@@ -1,0 +1,22 @@
+{
+  "name": "pruebas-automatizadas-selenium",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test/crud.test.js --reporter mochawesome --require mochawesome/register"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chai": "^5.2.1",
+    "chromedriver": "^138.0.5",
+    "mocha": "^11.7.1",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.34.0"
+  },
+  "devDependencies": {
+    "mochawesome-screenshots": "^1.7.3"
+  }
+}
